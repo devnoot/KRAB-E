@@ -1,0 +1,1 @@
+ac upload -p /dev/ttyUSB0 --fqbn esp32-bluepad32:esp32:esp32 receiver
