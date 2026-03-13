@@ -2,25 +2,10 @@
 
 ## Sub-Systems
 
-### Communication
+### Controls
 
-User communicates with ESP32 via a bluetooth controller.
+TO DO
 
-ESP32 relays command via message spec over serial to Arduino.
+## Build Notes
 
-#### Message Spec
-
-The ESP32 sends a command starting with `<` and ending with `>`
-
-The format is `<key:value>`
-
-##### Examples
-
-Set the left-front leg coxa servo to 90 degrees.
-
-`<LF_COXA:90>`
-
-Set the right-middle leg femur servo to 120 degrees.
-
-`<RM_FEMUR:120>`
-
+Before compiling either the KRAB-E or Controls modules, copy ControllerDataProto.h to the module root directory.
